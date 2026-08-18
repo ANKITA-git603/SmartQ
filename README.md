@@ -51,7 +51,37 @@ Token Called
  ↓
 Service Completed
 ```
+## 📂 Folder Structure
 
+```text
+SmartQ/
+├── backend/
+│   ├── server.js
+│   ├── config/
+│   │   └── db.js
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   └── seed/
+│       └── seedData.js
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── assets/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── public/
+│   └── package.json
+│
+├── screenshots/
+├── README.md
+└── .gitignore
 ## ⏱️ Waiting Time
 
 ```text
