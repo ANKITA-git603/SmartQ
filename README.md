@@ -1,74 +1,119 @@
-# SmartQ — Real-Time Queue & Service Management System
+# SmartQ — Real-Time Queue Management System
 
-> **A Web-Based Digital Queue Management System with Dynamic Predictive Waiting-Time Estimation**
+> **Book your token. Track your queue. Arrive when it's your turn.**
 
-SmartQ replaces physical standing queues with a digital token-based workflow, offering real-time position tracking, dynamic AI wait time estimations, QR arrival check-ins, staff counter control dashboards, public TV display screens, and admin analytics.
+SmartQ is a web-based digital queue management system that replaces physical
+queues with digital tokens.
 
----
+Users can book a token, track their live queue position, check estimated
+waiting time, receive notifications, and check in using a QR code.
 
-## 🚀 How to Open & Run in VS Code
+## ✨ Features
 
-### Step 1: Open in VS Code
-Open VS Code, press `Ctrl + Shift + P` (or `Cmd + Shift + P` on Mac), select **File: Open Folder**, and choose:
-```bash
-c:\Users\Ankita Gupta\OneDrive\Desktop\SmartQ
-```
-Or run in terminal:
-```bash
-cd "c:\Users\Ankita Gupta\OneDrive\Desktop\SmartQ"
-code .
-```
+### 👤 Customer
+- Register & Login
+- Select branch and service
+- Book dynamic token
+- Track live queue position
+- Estimated waiting time
+- QR check-in
+- Cancel token
+- Token history
+- Notifications
 
----
+### 👨‍💼 Staff
+- View active queue
+- Call next token
+- Start/complete service
+- Skip customers
+- Pause/resume queue
 
-### Step 2: Start Backend Server (Express + Socket.io)
-Open a terminal in VS Code (`Ctrl + ~`) and execute:
-```bash
-cd backend
-npm start
-```
-*Backend will run at: `http://localhost:5000`*
+### 👑 Admin
+- Manage branches, services and counters
+- Manage staff
+- Monitor queues
+- View analytics and reports
 
----
-
-### Step 3: Start Frontend App (React + Vite)
-Open a **second** terminal tab in VS Code and execute:
-```bash
-cd frontend
-npm run dev
-```
-*Frontend will run at: `http://localhost:3000`*
-
----
-
-## 🔑 Quick Demo Credentials & Roles
-
-SmartQ includes pre-populated sample data for College Administration, Hospitals, and Banks out-of-the-box. You can use the top **Live Portal Switcher** bar or sign in with:
-
-| Role | Email | Password | Access & Features |
-|---|---|---|---|
-| **Student / Customer** | `student@smartq.com` | `user123` | Book digital tokens, view live queue position & wait time, QR check-in, turn notifications |
-| **Staff Operator** | `staff1@smartq.com` | `staff123` | Call Next Customer, Start/Complete Service, Skip, Recall, Pause Queue |
-| **Administrator** | `admin@smartq.com` | `admin123` | Branch/Service/Counter CRUD, staff assignments, peak hours analytics & CSV export |
-| **Public TV Board** | *(No login needed)* | N/A | Digital signage for waiting halls with Web Speech audio voice callout simulator |
-
----
-
-## 🛠️ Project Structure
+## 🔄 How It Works
 
 ```text
-SmartQ/
-├── backend/
-│   ├── server.js              # Express app + Socket.io server
-│   ├── config/db.js           # Dual MongoDB + In-Memory Fallback store
-│   ├── controllers/           # Auth, Branch, Token, Queue, Analytics
-│   ├── models/                # User, Branch, Service, Counter, Token, Feedback
-│   ├── services/              # Prediction engine & Socket.io broadcasters
-│   └── seed/seedData.js       # Initial sample dataset
-└── frontend/
-    ├── src/
-    │   ├── components/        # Navbar, RoleSelector, TokenCard, QrModal, AudioAnnouncer
-    │   ├── context/           # AuthContext, SocketContext, NotificationContext
-    │   ├── pages/             # Home, Login, BookToken, CustomerDashboard, StaffDashboard, AdminDashboard, TvDisplayBoard
-    │   └── App.jsx            # Router & main application wrapper
+Login
+ ↓
+Select Branch & Service
+ ↓
+Book Token
+ ↓
+Track Queue
+ ↓
+QR Check-in
+ ↓
+Token Called
+ ↓
+Service Completed
 ```
+
+## ⏱️ Waiting Time
+
+```text
+Estimated Wait =
+People Ahead × Average Service Time
+```
+
+## ⚡ Real-Time Updates
+
+SmartQ uses **Socket.io** to update queue information in real time without
+requiring manual page refreshes.
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, Vite, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Authentication:** JWT
+- **Real-Time:** Socket.io
+- **QR:** QR Code
+
+## 🚀 Run Locally
+
+### Backend
+
+```bash
+cd backend
+npm install
+npm start
+```
+
+### Frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+## 🎯 Use Cases
+
+- 🎓 Colleges
+- 🏥 Hospitals
+- 🏦 Banks
+- 💇 Salons
+- 🏛️ Government Offices
+
+## 📌 Project Status
+
+**SmartQ is currently under active development.**
+
+The system is designed around three roles:
+
+```text
+Customer ↔ Staff ↔ Admin
+```
+
+## 👩‍💻 Author
+
+**Ankita Gupta**  
+B.Tech — Computer Science / Data Science
+
+> **Less waiting. Better service. Smarter queues.**
