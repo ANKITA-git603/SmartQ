@@ -1,0 +1,14 @@
+{
+  "name": "smartq-root",
+  "version": "1.0.0",
+  "description": "SmartQ - Real-Time Web-Based Queue Management System with Predictive Waiting-Time Estimation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node start-dev.js",
+    "start": "node start-dev.js",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "start:backend": "npm start --prefix backend",
+    "start:frontend": "npm run dev --prefix frontend"
+  }
+}
